@@ -11,7 +11,7 @@ body {
 }
 
 .app {
-  max-width: 800px;
+  max-width: 1100px;
   margin: 40px auto;
   padding: 0 16px;
 }
@@ -195,9 +195,311 @@ h1 {
   background: #eef2ff;
 }
 
-@media (max-width: 600px) {
+/* ── Tabs ─────────────────────────────────────────── */
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: #fff;
+  padding: 6px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.18s;
+}
+
+.tab:hover {
+  background: #f5f7ff;
+  color: #4a6cf7;
+}
+
+.tab-active {
+  background: #4a6cf7;
+  color: #fff;
+}
+
+/* ── Drop Zone ────────────────────────────────────── */
+.drop-zone {
+  border: 2px dashed #c7d2fe;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #fafbff;
+  margin-bottom: 16px;
+}
+
+.drop-zone:hover,
+.drop-zone.drag-over {
+  border-color: #4a6cf7;
+  background: #eef2ff;
+}
+
+.drop-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.drop-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.drop-sub {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.drop-hint {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* ── CSV hint box ─────────────────────────────────── */
+.csv-hint-box {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+.csv-hint-box code {
+  background: #e8eaf6;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  color: #3730a3;
+}
+
+.hint-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.hint-cols span {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+/* ── Analysis dashboard ───────────────────────────── */
+.analyzer-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analysis-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.analysis-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.analysis-sub {
+  font-size: 0.83rem;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.btn-outline {
+  padding: 8px 18px;
+  border: 1.5px solid #4a6cf7;
+  color: #4a6cf7;
+  background: none;
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+
+.btn-outline:hover {
+  background: #eef2ff;
+}
+
+/* ── Stats grid ───────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.stat-total {
+  background: linear-gradient(135deg, #4a6cf7 0%, #7c3aed 100%);
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.stat-total .stat-label {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.stat-total .stat-value {
+  color: #fff;
+}
+
+/* ── Charts row ───────────────────────────────────── */
+.charts-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 20px;
+}
+
+.chart-card h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 16px;
+}
+
+/* ── Chart tooltip ────────────────────────────────── */
+.chart-tooltip {
+  background: #1f2937;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.tooltip-label {
+  color: #d1d5db;
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+}
+
+.chart-tooltip p:not(.tooltip-label) {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ── Cost bar in table ────────────────────────────── */
+.cost-bar-track {
+  background: #f3f4f6;
+  border-radius: 4px;
+  height: 8px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cost-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+  min-width: 4px;
+}
+
+/* ── Save badge ───────────────────────────────────── */
+.save-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.save-ok {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.save-err {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ── Saved bills table row highlight ─────────────── */
+.row-selected td {
+  background: #eef2ff !important;
+}
+
+/* ── Delete button in table ───────────────────────── */
+.delete-btn {
+  background: none;
+  border: 1px solid #fca5a5;
+  color: #ef4444;
+  border-radius: 5px;
+  padding: 2px 8px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+}
+
+/* ── Comparison stat cards (higher / lower) ───────── */
+.stat-higher {
+  border-left: 4px solid #ef4444;
+}
+
+.stat-lower {
+  border-left: 4px solid #10b981;
+}
+
+/* ── Responsive ───────────────────────────────────── */
+@media (max-width: 640px) {
   .form-grid,
   .result-grid {
     grid-template-columns: 1fr;
+  }
+
+  .charts-row {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
   }
 }

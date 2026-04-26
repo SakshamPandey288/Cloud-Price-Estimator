@@ -1,0 +1,41 @@
+date,service,provider,region,cost
+2024-01,EC2,AWS,us-east-1,312.40
+2024-01,S3,AWS,us-east-1,45.20
+2024-01,RDS,AWS,us-east-1,198.60
+2024-01,Lambda,AWS,us-west-2,12.80
+2024-01,CloudFront,AWS,Global,28.90
+2024-01,Virtual Machines,Azure,eastus,145.00
+2024-01,Azure SQL Database,Azure,eastus,95.50
+2024-01,Blob Storage,Azure,eastus,22.30
+2024-01,Compute Engine,GCP,us-central1,175.20
+2024-01,Cloud Storage,GCP,us-central1,18.40
+2024-02,EC2,AWS,us-east-1,334.70
+2024-02,S3,AWS,us-east-1,52.10
+2024-02,RDS,AWS,us-east-1,210.40
+2024-02,Lambda,AWS,us-west-2,15.60
+2024-02,CloudFront,AWS,Global,33.20
+2024-02,Virtual Machines,Azure,eastus,160.00
+2024-02,Azure SQL Database,Azure,eastus,102.80
+2024-02,Blob Storage,Azure,eastus,25.60
+2024-02,Compute Engine,GCP,us-central1,188.50
+2024-02,Cloud Storage,GCP,us-central1,21.30
+2024-03,EC2,AWS,us-east-1,298.10
+2024-03,S3,AWS,us-east-1,48.90
+2024-03,RDS,AWS,us-east-1,205.30
+2024-03,Lambda,AWS,us-west-2,14.20
+2024-03,CloudFront,AWS,Global,30.50
+2024-03,Virtual Machines,Azure,eastus,152.40
+2024-03,Azure SQL Database,Azure,eastus,98.70
+2024-03,Blob Storage,Azure,eastus,23.80
+2024-03,Compute Engine,GCP,us-central1,182.60
+2024-03,Cloud Storage,GCP,us-central1,19.90
+2024-04,EC2,AWS,us-east-1,365.20
+2024-04,S3,AWS,us-east-1,61.30
+2024-04,RDS,AWS,us-east-1,225.80
+2024-04,Lambda,AWS,us-west-2,18.40
+2024-04,CloudFront,AWS,Global,39.60
+2024-04,Virtual Machines,Azure,eastus,178.90
+2024-04,Azure SQL Database,Azure,eastus,115.20
+2024-04,Blob Storage,Azure,eastus,29.40
+2024-04,Compute Engine,GCP,us-central1,201.30
+2024-04,Cloud Storage,GCP,us-central1,24.70
